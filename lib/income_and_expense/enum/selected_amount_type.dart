@@ -1,0 +1,1 @@
+enum SelectedAmountType { income, expense }
